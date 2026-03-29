@@ -41,7 +41,9 @@ I would like to think this app is superfast and would complete in less than 1-mi
 
 If **UseReportAutoSave **is False, this setting is ignored.  Any value less than or equal to 0 will use the DefaultAutoSave seconds of 120 (or 2-minutes).
 
-## TagGroupingSeparators
+## TagGroupingSeparators (nullable List<string>, default null)
 
-TODO
+This is an optional, non-standard feature related to tag naming.  I worked in a shop where for years we used the foward-slash, "/", to separate customer names in the preface of the tag name.  E.g. "Customer1/tagX", "Customer2/tagY", "Customer3/tagZ", etc.  The grouping would therefore be "Customer1", "Customer2", "Customer3", or null.
+
+Why not call it TagGroupingSeparator singular?  Because staffing changes, products change, and naming standards change.  I wanted to allow for the possibility that over time there could be more than just one separator character.
 
